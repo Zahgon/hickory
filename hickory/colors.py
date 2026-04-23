@@ -44,7 +44,7 @@ class Color:
         return self.colorize(item)
 
     def colorize(self, text: str) -> str:
-        return str(self) + text + '\033[m'
+        pass
 
     def __rmatmul__(self, item):
         return self(item)
